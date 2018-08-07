@@ -6,7 +6,9 @@ Show Segmentation Module. Show Segmentation aims at separating different show se
 in a video by detecting show boundaries. Achieving successful implementation of show
 segmentation will help us organize the video archives in a proper manner and make information
 retrieval much easier.
-### Methods employed
+### Dependencies
+
+### Methods Employed
 1. Audio Analysis
 2. Visual Analysis
 3. Text Analysis
