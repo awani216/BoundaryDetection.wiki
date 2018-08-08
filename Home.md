@@ -9,9 +9,9 @@ retrieval much easier.
 ### Dependencies
 
 ### Methods Employed
-1. Audio Analysis
-2. Visual Analysis
-3. Text Analysis
+1. [Audio Analysis](https://github.com/awani216/BoundaryDetection/wiki/Audio-Analysis)
+2. [Visual Analysis](https://github.com/awani216/BoundaryDetection/wiki/Visual-Analysis)
+3. [Textual Analysis](https://github.com/awani216/BoundaryDetection/wiki/Textual-Analysis)
 ### Working Procedure
 
 ### Future Scope
