@@ -15,6 +15,6 @@ retrieval much easier.
 ### Working Procedure
 
 ### Future Scope
-1. Audio Analysis
-2. Visual Analysis
-3. Text Analysis
+1. Audio Analysis: The module for the proper speech and music detection is finished. One can use them to collect the dataset of theme music. Then one can identify the show boundary by retriving the theme mucic with the help of vitrivr.
+
+2. Text Analysis: The model for bag of words is complete. It only requires a proper dataset of words that can accomapny a boundary.
