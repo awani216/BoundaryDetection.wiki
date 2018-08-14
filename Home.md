@@ -7,6 +7,12 @@ in a video by detecting show boundaries. Achieving successful implementation of 
 segmentation will help us organize the video archives in a proper manner and make information
 retrieval much easier.
 ### Dependencies
+To install all the dependencies required, execute the following commands:
+```
+cd BoundaryDetection/codes                                                                               
+python3 linux_installation.sh
+```
+This will install all the dependencies.
 
 ### Methods Employed
 1. [Audio Analysis](https://github.com/awani216/BoundaryDetection/wiki/Audio-Analysis)
