@@ -20,8 +20,9 @@ These manual annotations helped in the data collection part.
 ### Dependencies
 To install all the dependencies required, execute the following commands:
 ```
-cd BoundaryDetection/codes                                                                               
-python3 linux_installation.sh
+ git clone https://github.com/awani216/BoundaryDetection.git
+ cd BoundaryDetection/codes
+ ./linux_installation.sh
 ```
 This will install all the dependencies.
 
@@ -32,7 +33,25 @@ The working procedure can be divided into two parts:
 We stick to starting frames of any show for identifying the show boundary. For this, we are required to prepare the dataset of the starting frames of different shows. The dataset must be prepared according to the V type. For this, first, the audio is divided into music and speech segments. Then the commercial intervals are removed. Corresponding to each music intervals frames are generated. From the frames generated one need to identify the boundary frames and name them in the required format. This process is repeated for 2-3 videos of same V type.
 
 **2. Show Segmentation**\
-For any video, we first classify its audio into music and speech segments. We then filter out the commercials intervals from the obtained segments. Then the presence of logo in music interval is checked. If a logo is found, it is marked as a boundary and further execution is skipped for the total running time of the show. After this, the program looks for a new boundary and repeats this until the end of the recording.  
+For any video, we first classify its audio into music and speech segments. We then filter out the commercials intervals from the obtained segments. Then the presence of logo in music interval is checked. If a logo is found, it is marked as a boundary and further execution is skipped for the total running time of the show. After this, the program looks for a new boundary and repeats this until the end of the recording. 
+
+To segment a video file, the following two ways can be used:
+
+**1. From commandline**
+```
+git clone https://github.com/awani216/BoundaryDetection.git
+cd BoundaryDetection/codes
+./linux_installation.sh
+python3 showSegmentation.py showSegment -i <inputVideoFile> -st <subtitleFile>
+```
+
+> This will create the output boundary file at "files_generated/visualAnalysis/boundary.txt" and video will be segmented in the folder "files_generated/visualAnalysis"
+
+**2. Customising showSegmentation.py file.**\
+    Simply look at the help and change the values of required fields. Then run
+```
+python3 showSegmentation.py showSegment
+``` 
 
 ### Methods Employed
 1. [Audio Analysis](https://github.com/awani216/BoundaryDetection/wiki/Audio-Analysis)
