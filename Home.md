@@ -25,18 +25,20 @@ python3 linux_installation.sh
 ```
 This will install all the dependencies.
 
-### Methods Employed
-1. [Audio Analysis](https://github.com/awani216/BoundaryDetection/wiki/Audio-Analysis)
-2. [Visual Analysis](https://github.com/awani216/BoundaryDetection/wiki/Visual-Analysis)
-3. [Textual Analysis](https://github.com/awani216/BoundaryDetection/wiki/Textual-Analysis)
 ### Working Procedure
-The working procedure can be divided into two parts:\
+The working procedure can be divided into two parts:
 
 **1. Dataset Collection**\
 We stick to starting frames of any show for identifying the show boundary. For this, we are required to prepare the dataset of the starting frames of different shows. The dataset must be prepared according to the V type. For this, first, the audio is divided into music and speech segments. Then the commercial intervals are removed. Corresponding to each music intervals frames are generated. From the frames generated one need to identify the boundary frames and name them in the required format. This process is repeated for 2-3 videos of same V type.
 
 **2. Show Segmentation**\
 For any video, we first classify its audio into music and speech segments. We then filter out the commercials intervals from the obtained segments. Then the presence of logo in music interval is checked. If a logo is found, it is marked as a boundary and further execution is skipped for the total running time of the show. After this, the program looks for a new boundary and repeats this until the end of the recording.  
+
+### Methods Employed
+1. [Audio Analysis](https://github.com/awani216/BoundaryDetection/wiki/Audio-Analysis)
+2. [Visual Analysis](https://github.com/awani216/BoundaryDetection/wiki/Visual-Analysis)
+3. [Textual Analysis](https://github.com/awani216/BoundaryDetection/wiki/Textual-Analysis)
+4. [Boundary Frames Extraction](https://github.com/awani216/BoundaryDetection/wiki/Boundary-Frames-Extraction)
 
 ### Future Scope
 **1. Audio Analysis**\
@@ -47,8 +49,8 @@ The model for the bag of words is complete. It only requires a proper dataset of
 
 ### Todo
 **1. Commercial Classification correction**\
-Intially the module is dependent on captions file for identifying the commercial segments. However after intially analysis, it is identified that commercials are not marked correctly. A better way for commercial detection is required.
+Initially, the module is dependent on captions file for identifying the commercial segments. However, after initial analysis, it is identified that commercials are not marked correctly. A better way for commercial detection is required.
 
 **2. Frames dataset collection for different V-type**\
-Dataset of the V2 type video is available. Sample can be found here: [Sample Templates for V2 type videos](https://github.com/awani216/BoundaryDetection/tree/master/files_used/visualAnalysis/template).\
-Similar kind of dataset is required for other type of video as well.
+A dataset of the V2 type video is available. The sample can be found here: [Sample Templates for V2 type videos](https://github.com/awani216/BoundaryDetection/tree/master/files_used/visualAnalysis/template).\
+Similar kind of dataset is required for other types of video as well.
